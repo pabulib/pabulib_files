@@ -8,7 +8,7 @@ num_projects;27
 num_votes;27854
 budget;4672275
 vote_type;choose-1
-rule;greedy-no-skip
+rule;greedy
 date_begin;24.09.2025
 date_end;07.10.2025
 min_length;1
