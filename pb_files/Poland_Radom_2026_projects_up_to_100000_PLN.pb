@@ -19,6 +19,7 @@ max_sum_points;3
 edition;13
 language;pl
 currency;PLN
+experimental;1
 comment;#1: The city does not store ballot-level data. VOTES contain one synthetic row for each project-point entry, so voter_id identifies an entry, not a person or ballot. #2: Unused funds from the three budget categories were pooled to fund additional highest-scoring projects. Project 32 is marked with selected=2.
 PROJECTS
 project_id;cost;score;name;selected;neighborhood
