@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Bielsko-Biała
+description;Local PB in Bielsko-Biała, Wojska Polskiego
 country;Poland
 unit;Bielsko-Biała
 subunit;Wojska Polskiego

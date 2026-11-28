@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Bielsko-Biała
+description;Local PB in Bielsko-Biała, Grunwaldzkie
 country;Poland
 unit;Bielsko-Biała
 subunit;Grunwaldzkie

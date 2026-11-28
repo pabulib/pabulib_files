@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Tychy
+description;Local PB in Tychy, Żwaków
 country;Poland
 unit;Tychy
 subunit;Żwaków

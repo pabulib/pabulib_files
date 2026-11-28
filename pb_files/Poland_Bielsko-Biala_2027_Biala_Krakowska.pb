@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Bielsko-Biała
+description;Local PB in Bielsko-Biała, Biała Krakowska
 country;Poland
 unit;Bielsko-Biała
 subunit;Biała Krakowska

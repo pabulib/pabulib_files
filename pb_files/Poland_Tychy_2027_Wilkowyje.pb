@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Tychy
+description;Local PB in Tychy, Wilkowyje
 country;Poland
 unit;Tychy
 subunit;Wilkowyje

@@ -1,6 +1,6 @@
 META
 key;value
-description;Municipal PB in Tychy
+description;Local PB in Tychy, Jaroszowice, Urbanowice, Wygorzele
 country;Poland
 unit;Tychy
 subunit;Jaroszowice, Urbanowice, Wygorzele
